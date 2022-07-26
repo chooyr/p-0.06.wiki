@@ -1,1 +1,1 @@
-Welcome to the p-0.06 wiki!
+Stuff that didn't work or too insignificant to publish
